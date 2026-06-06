@@ -1,0 +1,13 @@
+# Model Hyperparameters
+model:
+  encoder_layers: [16, 8, 4]
+  epochs: 50
+  batch_size: 32
+  validation_split: 0.1
+
+# Training settings
+training:
+  data_path: "data/creditcard.csv"
+  model_save_path: "models/fraud_autoencoder.h5"
+  scaler_save_path: "models/scaler.pkl"
+  threshold_percentile: 95

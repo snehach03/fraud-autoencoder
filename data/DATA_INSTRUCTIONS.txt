@@ -1,0 +1,6 @@
+### How to get the data:
+1. Go to Kaggle: https://www.kaggle.com/mlg-ulb/creditcardfraud
+2. Download 'creditcard.csv'.
+3. Place it in this 'data/' folder.
+
+The code expects a file named 'creditcard.csv' in this folder to run.

@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[.pyc|.pyoairlines]
+*.py[wb]
+*.pygame
+*.pyg
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Data and Env
+data/*.csv
+venv/
+.env
+
+# OS
+.DS_Store
+Thumbs.db
